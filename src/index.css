@@ -10,3 +10,12 @@
 body {
   @apply bg-charcoal text-almond font-body;
 }
+
+:root {
+  color-scheme: dark;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #CEC0B3 transparent;
+}
